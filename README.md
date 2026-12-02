@@ -1,5 +1,8 @@
 # eNotas GW PHP client v2
 
+> **O eNotas Gateway agora é Nota Gateway.** A documentação está em [docs.notagateway.com.br](https://docs.notagateway.com.br).
+>
+> Exemplos atualizados de uso da API (curl, Node.js, Python, PHP e .NET) estão em [NotaGateway/notagateway-exemplos-api](https://github.com/NotaGateway/notagateway-exemplos-api).
 
 ### Instalação
 
